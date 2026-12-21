@@ -1,6 +1,7 @@
 import HeroShrinkSignedCard from "@/components/sections/hero/HeroShrinkSignedCard";
 import AboutTwoVoiceStatement from "@/components/sections/about/AboutTwoVoiceStatement";
 import ServicesSplitCoverSlide from "@/components/sections/features/ServicesSplitCoverSlide";
+import LiquidGlassCarousel from "@/components/library/osmo/sliders/LiquidGlassCarousel";
 import MetricsSignatureCount from "@/components/sections/metrics/MetricsSignatureCount";
 import TestimonialFanStack from "@/components/sections/testimonial/TestimonialFanStack";
 import FaqTwoVoiceAccordion from "@/components/sections/faq/FaqTwoVoiceAccordion";
@@ -82,6 +83,15 @@ export default function HomePage() {
           coverImageAlt="Glasses and notebook near medical supplies"
           caption="Milla 8, Panamá · 2026"
           linkText="Servicios"
+        />
+      </div>
+
+      <div id="gallery" data-webild-section="LiquidGlassCarousel" data-webild-section-id="LiquidGlassCarousel-1" data-section="gallery">
+        <LiquidGlassCarousel
+          eyebrow="CLÍNICA MIS PROVINCIAS · MILLA 8"
+          titleHeavy="NUESTRA"
+          titleSerif="Galería Médica"
+          description="Explora nuestras instalaciones, áreas de atención, laboratorio clínico e inyectables en Panamá a través de nuestro visor de lente cristalina."
         />
       </div>
 
