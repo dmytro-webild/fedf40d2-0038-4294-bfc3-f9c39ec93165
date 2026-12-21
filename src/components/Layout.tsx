@@ -22,6 +22,10 @@ export default function Layout() {
               href: "#services"
             },
             {
+              name: "Galería",
+              href: "#gallery"
+            },
+            {
               name: "Opiniones",
               href: "#testimonial"
             },
@@ -80,6 +84,10 @@ export default function Layout() {
             {
               label: "Servicios",
               href: "#services"
+            },
+            {
+              label: "Galería",
+              href: "#gallery"
             },
             {
               label: "Contacto",
