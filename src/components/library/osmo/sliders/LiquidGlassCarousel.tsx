@@ -40,10 +40,10 @@ const DEFAULT_ITEMS: LiquidGlassItem[] = [
     href: "#contact-form-portrait",
   },
   {
-    image: "https://img.b2bpic.net/free-photo/glasses-notebook-near-medical-supplies_23-2147796474.jpg",
+    image: "https://img.b2bpic.net/free-photo/medical-vacutainer-with-blood-sample-standing-table-pharmaceutical-examination_482257-10477.jpg",
     title: "Laboratorio Clínico",
     subtitle: "Toma de muestras y resultados de alta precisión con la mayor rapidez",
-    alt: "Equipamiento e insumos de laboratorio clínico",
+    alt: "Medical vacutainer with blood sample standing on table during pharmaceutical examination",
     href: "#services",
   },
   {
