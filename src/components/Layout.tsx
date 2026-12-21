@@ -57,7 +57,7 @@ export default function Layout() {
         <FooterTabPanel
           titleHeavy="Atención médica"
           titleSerif="de calidad en Panamá."
-          imageSrc="https://img.b2bpic.net/free-photo/stethoscope-clipboard-doctor-s-uniform-white-neat-wooden-desk_1387-475.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/stethoscope-clipboard-doctor-s-uniform-white-neat-wooden-desk_1387-475.jpg?_wi=2"
           imageAlt="Equipo médico en Clínica Mis Provincias"
           pagesTitle="Navegación"
           pages={[
