@@ -34,7 +34,7 @@ export default function HomePage() {
             text: "Contacto",
             href: "#contact-form-portrait"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/stethoscope-clipboard-doctor-s-uniform-white-neat-wooden-desk_1387-475.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/stethoscope-clipboard-doctor-s-uniform-white-neat-wooden-desk_1387-475.jpg?_wi=1"
           imageAlt="stethoscope and uniform on desk"
           marquee={[
             "Salud de confianza para tu familia",
