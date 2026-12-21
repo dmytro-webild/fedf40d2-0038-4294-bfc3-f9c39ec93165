@@ -8,6 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarMonogramSilver
           brand="Clínica Mis Provincias"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NlIN2ZeUtrx51Yhy2zyykPo1JT/uploaded-1797867936000-zwaqjep6.png"
           navItems={[
             {
               name: "Inicio",
@@ -67,6 +68,8 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterTabPanel
+          brand="Clínica Mis Provincias"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3NlIN2ZeUtrx51Yhy2zyykPo1JT/uploaded-1797867936000-zwaqjep6.png"
           titleHeavy="Atención médica"
           titleSerif="de calidad en Panamá."
           imageSrc="https://img.b2bpic.net/free-photo/stethoscope-clipboard-doctor-s-uniform-white-neat-wooden-desk_1387-475.jpg?_wi=2"
