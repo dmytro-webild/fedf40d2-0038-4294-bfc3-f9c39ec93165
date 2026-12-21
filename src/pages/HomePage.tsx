@@ -37,8 +37,8 @@ export default function HomePage() {
           imageSrc="https://img.b2bpic.net/free-photo/stethoscope-clipboard-doctor-s-uniform-white-neat-wooden-desk_1387-475.jpg?_wi=1"
           imageAlt="stethoscope and uniform on desk"
           marquee={[
-            "Salud de confianza para tu familia",
-            "Atención rápida y personalizada"
+            "Lun-Sáb: 8:00 a.m. – 9:00 p.m. · Dom: 9:00 a.m. – 6:00 p.m.",
+            "Salud de confianza para tu familia"
           ]}
           ariaLabel="Sección principal de Clínica Mis Provincias"
         />
@@ -107,9 +107,9 @@ export default function HomePage() {
               label: "Satisfacción de pacientes"
             },
             {
-              value: 24,
-              suffix: "/7",
-              label: "Disponibilidad de atención"
+              value: 7,
+              suffix: " días",
+              label: "Lun-Sáb 8am-9pm · Dom 9am-6pm"
             }
           ]}
         />
@@ -182,8 +182,8 @@ export default function HomePage() {
           linkText="Contáctanos"
           items={[
             {
-              title: "¿Cuáles son los horarios?",
-              description: "Estamos abiertos todos los días hasta las 9:00 p.m."
+              title: "¿Cuáles son los horarios de atención?",
+              description: "Atendemos de lunes a sábado de 8:00 a.m. a 9:00 p.m. y los domingos de 9:00 a.m. a 6:00 p.m."
             },
             {
               title: "¿Atienden urgencias?",
@@ -201,6 +201,7 @@ export default function HomePage() {
         <ContactFormPortrait
           heavyTitle="Contáctanos"
           serifTitle="Atención Rápida"
+          description="Horarios: Lunes a Sábado de 8:00 a.m. a 9:00 p.m. | Domingos de 9:00 a.m. a 6:00 p.m. Ubicados en C. Milla 8, Panamá."
           fields={[
             {
               name: "name",

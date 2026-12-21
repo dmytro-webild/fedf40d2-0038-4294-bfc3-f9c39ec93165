@@ -44,6 +44,14 @@ export default function Layout() {
               href: "tel:2311742"
             },
             {
+              label: "Lun-Sáb: 8:00 a.m. - 9:00 p.m.",
+              href: "#faq-two-voice-accordion"
+            },
+            {
+              label: "Dom: 9:00 a.m. - 6:00 p.m.",
+              href: "#faq-two-voice-accordion"
+            },
+            {
               label: "C. Milla 8, Panamá",
               href: "#contact-form-portrait"
             }
@@ -78,15 +86,15 @@ export default function Layout() {
               href: "#contact-form-portrait"
             }
           ]}
-          socialsTitle="Contacto y Redes"
+          socialsTitle="Contacto y Horarios"
           socials={[
             {
-              label: "Facebook",
-              href: "#"
+              label: "Lun - Sáb: 8:00 a.m. - 9:00 p.m.",
+              href: "#faq-two-voice-accordion"
             },
             {
-              label: "Instagram",
-              href: "#"
+              label: "Dom: 9:00 a.m. - 6:00 p.m.",
+              href: "#faq-two-voice-accordion"
             },
             {
               label: "Llamar al 231-1742",
