@@ -79,7 +79,7 @@ const FooterTabPanel = ({
           <div className="relative mx-auto flex w-[var(--container)] flex-col items-center pt-[clamp(3.5rem,8vw,6.5rem)]">
             <div className="flex flex-col items-center">
               {logoSrc ? (
-                <img src={logoSrc} alt={brand ?? ""} loading="lazy" decoding="async" className="mb-[clamp(1.25rem,2.5vw,2rem)] block h-[2.5rem] w-auto max-w-[14rem] object-contain" />
+                <img src={logoSrc} alt={brand ?? ""} loading="lazy" decoding="async" className="mb-[clamp(1.25rem,2.5vw,2rem)] block h-[3rem] w-auto max-w-[14rem] object-contain rounded-lg bg-white/95 px-3 py-1.5 shadow-sm" />
               ) : (
                 brand && <p className="mb-[clamp(1.25rem,2.5vw,2rem)] text-[length:var(--text-label)] font-medium uppercase leading-[1.2] tracking-[var(--label-tracking)] text-foreground/70">{brand}</p>
               )}
